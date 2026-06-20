@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>荣格八维 3D 整体思维模型</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="stage" aria-label="荣格八维 3D 互动模型">
+        <canvas id="modelCanvas"></canvas>
+
+        <div class="function-quick-nav" id="functionQuickNav" aria-label="荣格八维快捷选单"></div>
+      </section>
+
+      <aside class="info-panel" aria-live="polite">
+        <nav class="side-tabs" aria-label="侧栏内容">
+          <button type="button" class="is-active" data-side-tab="personality">人格</button>
+          <button type="button" data-side-tab="concept">概念</button>
+        </nav>
+        <div id="personalityPanel" class="side-panel">
+          <section id="perspectivePanel" class="perspective-panel" aria-label="人格注意力视图" hidden>
+            <h3>人格注意力</h3>
+            <div class="perspective-wrap">
+              <svg id="perspectiveSvg" viewBox="0 0 300 160" aria-hidden="true"></svg>
+              <div id="perspectiveText" class="perspective-text"></div>
+            </div>
+            <div id="perspectiveOverlay" class="perspective-overlay" aria-hidden="true"></div>
+          </section>
+          <section class="type-paths" aria-label="MBTI 球体路径">
+            <h3>MBTI</h3>
+            <div id="typeGrid" class="type-grid"></div>
+            <p id="typePathText"></p>
+            <div id="typeStackGroups" class="type-stack-groups"></div>
+          </section>
+          <section id="functionPanel" class="function-panel" aria-label="功能内容" hidden>
+            <h2 id="functionName"></h2>
+            <p id="functionAxis" class="axis"></p>
+            <p id="functionDescription"></p>
+            <div id="functionDetails" class="function-details">
+            </div>
+            <div class="metric-grid">
+              <div>
+                <span>方向</span>
+                <strong id="functionDirection">未选取</strong>
+              </div>
+              <div>
+                <span>象限</span>
+                <strong id="functionQuadrant">未选取</strong>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div id="conceptPanel" class="side-panel" hidden>
+          <section class="theory-panel" aria-label="理论内容">
+            <div id="theoryGrid" class="theory-grid"></div>
+          </section>
+        </div>
+        <div class="sileus-signature" aria-label="Sileus">
+          <span>@</span><span>S</span><span>I</span><span>L</span><span>E</span><span>U</span><span>S</span>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
